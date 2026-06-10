@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Image Background Batch Remover Pro</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+
+            <div class="logo">
+                <h2>BG Remover Pro</h2>
+            </div>
+
+            <button class="header-btn">
+                Batch Processing
+            </button>
+
+        </div>
+    </header>
+
+    <section class="hero">
+
+        <div class="container">
+
+            <h1>
+                Remove Background From Multiple Images Instantly
+            </h1>
+
+            <p>
+                Upload one or hundreds of images and remove backgrounds with a single click.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="upload-section">
+
+        <div class="container">
+
+            <div id="drop-area">
+
+                <h3>
+                    Drag & Drop Images Here
+                </h3>
+
+                <p>
+                    or click below
+                </p>
+
+                <input
+                    type="file"
+                    id="imageInput"
+                    multiple
+                    accept="image/*"
+                >
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="preview-section">
+
+        <div class="container">
+
+            <h2>
+                Selected Images
+            </h2>
+
+            <div id="previewContainer">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="action-section">
+
+        <div class="container">
+
+            <button id="removeBtn">
+                Remove Backgrounds
+            </button>
+
+            <button id="downloadAllBtn">
+                Download All ZIP
+            </button>
+
+        </div>
+
+    </section>
+
+    <section class="result-section">
+
+        <div class="container">
+
+            <h2>
+                Processed Images
+            </h2>
+
+            <div id="resultContainer">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <div id="loader">
+
+        <div class="spinner"></div>
+
+        <p>
+            Processing Images...
+        </p>
+
+    </div>
+
+    <footer>
+
+        <div class="container">
+
+            <p>
+                © 2026 Image Background Batch Remover Pro
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+
+    <script src="assets/js/uploader.js"></script>
+    <script src="assets/js/remover.js"></script>
+    <script src="assets/js/downloader.js"></script>
+    <script src="assets/js/app.js"></script>
+
+</body>
+</html>

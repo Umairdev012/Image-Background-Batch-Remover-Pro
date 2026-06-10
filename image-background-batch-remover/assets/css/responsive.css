@@ -1,0 +1,164 @@
+/* =========================
+   LARGE LAPTOPS
+========================= */
+
+@media (max-width:1200px){
+
+    .hero h1{
+        font-size:48px;
+    }
+
+}
+
+/* =========================
+   TABLETS
+========================= */
+
+@media (max-width:992px){
+
+    .hero{
+        padding:60px 0;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    #drop-area{
+        padding:60px 20px;
+    }
+
+    #previewContainer,
+    #resultContainer{
+
+        grid-template-columns:
+        repeat(auto-fill,minmax(220px,1fr));
+    }
+
+}
+
+/* =========================
+   MOBILE DEVICES
+========================= */
+
+@media (max-width:768px){
+
+    header .container{
+
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .logo h2{
+        font-size:24px;
+    }
+
+    .hero h1{
+        font-size:34px;
+    }
+
+    .hero p{
+        font-size:15px;
+    }
+
+    #drop-area{
+
+        padding:45px 15px;
+    }
+
+    #drop-area h3{
+        font-size:22px;
+    }
+
+    #previewContainer,
+    #resultContainer{
+
+        grid-template-columns:1fr;
+    }
+
+    .action-section .container{
+
+        flex-direction:column;
+        align-items:center;
+    }
+
+    #removeBtn,
+    #downloadAllBtn{
+
+        width:100%;
+        max-width:350px;
+    }
+
+}
+
+/* =========================
+   SMALL PHONES
+========================= */
+
+@media (max-width:480px){
+
+    .container{
+        width:95%;
+    }
+
+    .hero{
+        padding:40px 0;
+    }
+
+    .hero h1{
+        font-size:28px;
+        line-height:1.3;
+    }
+
+    .hero p{
+        font-size:14px;
+    }
+
+    #drop-area{
+
+        border-width:2px;
+        border-radius:20px;
+
+        padding:35px 12px;
+    }
+
+    #drop-area h3{
+        font-size:20px;
+    }
+
+    #imageInput{
+        width:100%;
+    }
+
+    .image-card img{
+        height:220px;
+    }
+
+    #removeBtn,
+    #downloadAllBtn{
+
+        padding:16px;
+        font-size:15px;
+    }
+
+}
+
+/* =========================
+   EXTRA SMALL PHONES
+========================= */
+
+@media (max-width:360px){
+
+    .hero h1{
+        font-size:24px;
+    }
+
+    .logo h2{
+        font-size:20px;
+    }
+
+}
